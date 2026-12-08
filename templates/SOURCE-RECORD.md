@@ -1,0 +1,15 @@
+﻿# Technical Source Record
+- Publisher/manufacturer:
+- Exact part number/product/topic:
+- Document title and number:
+- Revision/version/publication date:
+- Official URL:
+- Access date:
+- Source type: Datasheet / Reference manual / Standard / App note / API docs / Paper
+- Relevant section/page/table:
+- Key facts summarised in my own words:
+- Operating conditions and limitations:
+- Errata/revision notes:
+- Licence/redistribution terms:
+- Related learning module/project:
+- Follow-up questions:

@@ -1,0 +1,18 @@
+﻿# Embedded Glossary
+- ADC: Analog-to-digital converter.
+- BSP: Board support package.
+- DMA: Direct memory access.
+- HAL: Hardware abstraction layer.
+- ISR: Interrupt service routine.
+- MCU: Microcontroller unit.
+- RTOS: Real-time operating system.
+- SoC: System on chip.
+- SWD: Serial Wire Debug.
+- JTAG: Test/debug interface family.
+- UART: Asynchronous serial interface.
+- SPI: Synchronous serial peripheral interface.
+- I2C: Two-wire serial bus.
+- CAN: Controller Area Network.
+- PWM: Pulse-width modulation.
+- OTA: Over-the-air update.
+- CRC: Cyclic redundancy check.
